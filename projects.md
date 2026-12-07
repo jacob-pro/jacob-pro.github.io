@@ -50,6 +50,9 @@ A non-exhaustive list of interesting software projects I have developed or contr
 
 ### Smaller Contributions
 
+[libbpf-rs](https://github.com/libbpf/libbpf-rs):
+Added support for opening read-only eBPF maps ([#1417](https://github.com/libbpf/libbpf-rs/pull/1417)).
+
 [lettuce-io/lettuce-core](https://github.com/lettuce-io/lettuce-core): 
 Fix for TLS CA-only verification ([#2329](https://github.com/redis/lettuce/pull/2329)), 
 improvements made to refresh logging ([#2338](https://github.com/redis/lettuce/pull/2338)).
